@@ -1,0 +1,15 @@
+# Novelty dossier (MinoritySet (Paper 12))
+**Provisional, self-assessed, not independently reviewed.**
+
+Established (do not claim): MC conformal under ambiguous ground truth (Stutz et al., arXiv 2307.09302, code pinned), soft-label calibration, omitted-mass CRC. Remaining room: annotation-budget efficiency and group-aware control. Status: *Unverified*; see smoke finding below, which argues against a mean-risk efficiency claim.
+
+Classification vocabulary: Established / Incremental / Potentially novel / Directly contradicted / Unverified. Nothing here is yet classified as Potentially novel with evidence; do not claim absence of prior work from the failure of an initial search.
+
+## Phase 0 literature outcome (2026-12-02; reader-reported; see docs/literature_review.md and papers/summaries/)
+- **Reproduction (adapted, not exact):** the official B5 and B6 code runs on CPU through a numpy stand-in for jax (jax and absl not installed; repo unmodified), using the colab dermatology protocol (alpha 0.27, m=10, 50/50, 100 trials): CP on voted labels 0.619 coverage / 2.69 set size (paper 0.62 / 2.66); B5 0.731 / 4.60 (paper 0.73 / 4.57); B6 0.726 / 4.49 (paper 0.73 / 4.54). The RNG differs from jax; the repo has 1,947 cases vs 1,949 in the paper. Released B6 uses a plain ECDF without the paper's DKW band, so it carries only the approximate guarantee. The scratch shim lives in the reader's scratchpad; copy it into scripts/ before relying on it.
+- Moving to ChaosNLI is mechanical (K=3, soft labels = counts/100); `aggregated_coverage` equals one minus omitted mass. The reader also found aggregated coverage about 0.55 on the most ambiguous decile of items (B5) vs 0.73 overall: mean control leaves the contested tail uncontrolled. This is a lead, not yet a result of ours.
+- Mean-risk estimand = Stutz et al.'s aggregated coverage; omitted-mass control = CRC with soft-label weights. Consistent with our synthetic-predictor smoke (B4 flat in k): no budget-efficiency gap at the mean level.
+- Group/tail/multi-risk theory is pre-empted: CRC Props 4-5, LTT Prop 6, and three group-conditional CRC preprints (Blot et al.; Aldirawi and Guo; Combes et al.; abstract level). At best M3 survives as an empirical rater-group study (incremental). Allocation has prior art on DICES (Parrish et al. pilot-then-group-upsample; van der Meer et al., EMNLP 2024 active annotator choice). A guarantee-preserving allocation was not found; search was shallow, so unverified.
+- ChaosNLI SNLI/MNLI subsets were selected for low original agreement, which confounds contested-item claims. M4 is not defined in any repo file (define it or drop it).
+- DICES (metadata only, not downloaded): GitHub README says CC BY 4.0 (API licence field null); DICES-350 is one CSV, 350 conversations, 123 raters all rating every item, 43,050 rows; papers cite 120, 123 or 104 raters, so the data must settle the count. It is the right dataset for the rater-group experiment; 350 items makes worst-group estimates noisy.
+- Calibration: the opening is the tail/group question on real predictions and DICES rater groups, not mean omitted mass. Test it before judging M3.

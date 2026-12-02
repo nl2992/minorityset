@@ -1,0 +1,8 @@
+key,pages,chars,title_word_hit,verdict
+chaosnli,13,49176,1.0,TITLE_MATCH
+conformal_risk_control,19,48670,1.0,TITLE_MATCH
+cp_ambiguous_gt,25,87261,1.0,TITLE_MATCH
+dices,22,61538,1.0,TITLE_MATCH
+diversity_aware_annotation,8,33002,1.0,TITLE_MATCH
+learn_then_test,35,94414,1.0,TITLE_MATCH
+stop_measuring_calibration,24,51927,1.0,TITLE_MATCH

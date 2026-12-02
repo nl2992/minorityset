@@ -1,0 +1,8 @@
+key,title,url,pdf_url,status,sha256_16
+cp_ambiguous_gt,Conformal Prediction under Ambiguous Ground Truth,https://arxiv.org/abs/2307.09302,https://arxiv.org/pdf/2307.09302,FULLTEXT_DOWNLOADED,a4aaa65a194a2cb0
+chaosnli,What Can We Learn from Collective Human Opinions on NLI Data (ChaosNLI),https://aclanthology.org/2020.emnlp-main.734/,https://aclanthology.org/2020.emnlp-main.734.pdf,FULLTEXT_DOWNLOADED,59761e30fb0e9c83
+stop_measuring_calibration,Stop Measuring Calibration When Humans Disagree,https://aclanthology.org/2022.emnlp-main.124/,https://aclanthology.org/2022.emnlp-main.124.pdf,FULLTEXT_DOWNLOADED,d51d220660501c3e
+dices,DICES Dataset,https://arxiv.org/abs/2306.11247,https://arxiv.org/pdf/2306.11247,FULLTEXT_DOWNLOADED,13bacc2af1b33bc7
+diversity_aware_annotation,Diversity-Aware Annotation,https://aclanthology.org/2024.safety4convai-1.2/,https://aclanthology.org/2024.safety4convai-1.2.pdf,FULLTEXT_DOWNLOADED,e9b3ec4e866beb5a
+conformal_risk_control,Conformal Risk Control,https://arxiv.org/abs/2208.02814,https://arxiv.org/pdf/2208.02814,FULLTEXT_DOWNLOADED,32c3b9689cb69dbe
+learn_then_test,Learn then Test,https://arxiv.org/abs/2110.01052,https://arxiv.org/pdf/2110.01052,FULLTEXT_DOWNLOADED,a43d0f089add075e
